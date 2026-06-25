@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Especialistas en instrumentos musicales, reparación y cursos.">
+        <meta name="author" content="Jean Namo">
+        <meta name="keywords" content="música, instrumentos, guitarras, bajos, tabs, luthier">
+        <title>El Rincón del Juglar</title>
+        <link rel="stylesheet" href="dist/css/bootstrap.min.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        <link rel="stylesheet" href="dist/css/juglar-style.css">
+        <link rel="stylesheet" href="dist/css/mystyle.css">
+    </head>
+    <body class="body-color">
+        <!--Cabecera-->
+        <header class="head">
+            <nav class="navbar navbar-expand-lg border-3 border-bottom brd-color">
+                <div class="container">
+                    <a class="navbar-brand fwbold" href="index.html">
+                        <img src="dist/Logo/Logo_Oficial.png" alt="Logo_Oficial" width="200">
+                    </a>
+                    <!-- Botón hamburguesa: solo visible en pantallas pequeñas -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>                  
+                    <div class="collapse navbar-collapse" id="menu">
+                        <!--Barra de busqueda-->
+                        <div class="container">
+                            <form class="d-block d-md-flex search-box" role="search">
+                                <input class="form-control w-100 me-0 me-md-2 mb-2 mb-md-0" type="search" placeholder="Buscar..." aria-label="Search">
+                                <button class="btn btn-mi-boton" type="submit">Buscar</button>
+                            </form>
+                        </div>
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link active text-white" href="index.html">Inicio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-white" href="#cuenta">Cuenta</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-white" href="#carrito">Carrito</a>
+                            </li>
+                        </ul>                    
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <!--Cuerpo-->
+        <main>
+            <!--Seccion menu-->
+            <section class="py-2 color-py">
+                <div class="container mt-2">
+                    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-3 justify-content-center align-items-center">
+                        <div class="col-md-6 d-flex justify-content-center align-items-center">
+                            <div class="col-md-6 d-flex justify-content-center align-items-center">
+                                <a href="index.html" class="w-100 text-center">
+                                    <img class="tamaño img-fluid" src="dist/imagenes/Menús/Ofertas.png" alt="Ofertas">
+                                </a>
+                            </div>                            
+                        </div>
+                        <div class="col-md-6 d-flex justify-content-center align-items-center">
+                            <div class="col-md-6 d-flex justify-content-center align-items-center">
+                                <a href="index.html" class="w-100 text-center">
+                                    <img class="tamaño img-fluid" src="dist/imagenes/Menús/Instrumentos.png" alt="Ofertas">
+                                </a>
+                            </div>                            
+                        </div>
+                        <div class="col-md-6 d-flex justify-content-center align-items-center">
+                            <div class="col-md-6 d-flex justify-content-center align-items-center">
+                                <a href="index.html" class="w-100 text-center">
+                                    <img class="tamaño img-fluid" src="dist/imagenes/Menús/Accesorios.png" alt="Ofertas">
+                                </a>
+                            </div>                            
+                        </div>
+                        <div class="col-md-6 d-flex justify-content-center align-items-center">
+                            <div class="col-md-6 d-flex justify-content-center align-items-center">
+                                <a href="index.html" class="w-100 text-center">
+                                    <img class="tamaño img-fluid" src="dist/imagenes/Menús/Cursos.png" alt="Ofertas">
+                                </a>
+                            </div>                            
+                        </div>
+                        <div class="col-md-6 d-flex justify-content-center align-items-center">
+                            <div class="col-md-6 d-flex justify-content-center align-items-center">
+                                <a href="index.html" class="w-100 text-center">
+                                    <img class="tamaño img-fluid" src="dist/imagenes/Menús/Nosotros.png" alt="Ofertas">
+                                </a>
+                            </div>                            
+                        </div>
+                </div>
+                </div>
+            </section>
+            <!--Sección ofertas genericas-->
+            <section class="py-2">
+                <div class="container">
+                    <div class="row align-items-center g-4">
+                        <div class="col-12 col-lg-6" data-aos="fade-left">
+                            <h5>Las mejores ofertas <span class="badge text-bg-secondary">20% dcto.</span></h5>
+                            <h1 class="display-5 text-black fw-bold">El Rincón del Juglar</h1>
+                            <p class="text-black fw-bold">¡Bienvenidos a la caja musical!</p>
+                        </div>
+                        <div class="col-12 col-lg-6" data-aos="fade-down">
+                            <div id="micarousel" class="carousel slide" data-bs-ride="carousel">
+                                <!--Botones del carrusel-->
+                                <div class="carousel-indicators">
+                                    <button type="button" data-bs-target="#micarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                                    <button type="button" data-bs-target="#micarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                                    <button type="button" data-bs-target="#micarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                                </div>
+                                <div class="carousel-inner estilo-borde">
+                                    <!--Active porque se muestra primero-->
+                                    <div class="carousel-item active">
+                                        <img src="dist/Instrumentos/Ofertas/guitarra.png" class="d-block w-100" alt="Oferta_guitarra">
+                                        <div class="carousel-caption d-none d-md-block .carousel-caption-text">
+                                            <h5 class="color-texto">Pack de guitarra</h5>
+                                            <p class="color-texto">Inlcuye cuerdas, amplificador y afinador</p>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="dist/Instrumentos/Ofertas/piano.jpeg" class="d-block w-100" alt="Oferta_piano">
+                                        <div class="carousel-caption d-none d-md-block">
+                                            <h5 class="color-texto">Piano Yamaha</h5>
+                                            <p class="color-texto">Icónico piano de la marca Yamaha</p>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="dist/Instrumentos/Ofertas/microfono.png" class="d-block w-100" alt="Oferta_microfono">
+                                        <div class="carousel-caption d-none d-md-block">
+                                            <h5 class="color-texto">Micrófono WYNGR</h5>
+                                            <p class="color-texto">Incluye cable de 20mts.</p>
+                                        </div>
+                                    </div>
+                                    <button class="carousel-control-prev" type="button" data-bs-target="#micarousel" data-bs-slide="prev">
+                                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                        <span class="visually-hidden">Previous</span>
+                                    </button>
+                                    <button class="carousel-control-next" type="button" data-bs-target="#micarousel" data-bs-slide="next">
+                                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                        <span class="visually-hidden">Next</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!--Contenedor titulo artistas-->
+            <section class="py-4">
+                <div class="container">
+                    <div class="row align-items-center g-4">
+                        <div class="col-12 col-lg-6" data-aos="fade-left">
+                            <h1 class="display-6 text-black fw-bold">Nuestros Artistas</h1>
+                        </div>
+                    </div>
+                </div>
+            </section>    
+            <!--Sección de cards-artistas-->
+            <section class="py-4">
+                <div class="container">
+                    <div class="row g-4"><!--g-4 que no se vea pegado al achicar-->
+                        <div class="col-12 col-sm-6 col-lg-4 col-xl-3" data-aos="flip-left">
+                            <div class="card card-libro box-shadow">
+                                <img src="dist/imagenes/Artistas/Joey1.jpg" class="card-img-top  tam-card" alt="imagen de card">
+                                <div class="card-body d-flex flex-column justify-content-between">
+                                    <h4 class="card-title text-center fw-bold text-danger-emphasis">Joey Jordinson</h4>
+                                    <p class="card-text">Baterista de la banda Slipknot</p>
+                                    <p class="text-end">    
+                                        <span class="badge text-bg-danger">Antichrist Mask</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-lg-4 col-xl-3" data-aos="flip-left">
+                            <div class="card card-libro box-shadow">
+                                <img src="dist/imagenes/Artistas/jim2.jpg" class="card-img-top tam-card" alt="imagen de card">
+                                <div class="card-body d-flex flex-column justify-content-between">
+                                    <h4 class="card-title text-center fw-bold text-danger-emphasis">Jim Root</h4>
+                                    <p class="card-text">Guitarrista de la banda Slipknot</p>
+                                    <p class="text-end">    
+                                        <span class="badge text-bg-danger">Dark Jester Mask</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-lg-4 col-xl-3" data-aos="flip-left">
+                            <div class="card card-libro box-shadow">
+                                <img src="dist/imagenes/Artistas/Paul_Gray_2.jfif" class="card-img-top tam-card" alt="imagen de card">
+                                <div class="card-body d-flex flex-column justify-content-between">
+                                    <h4 class="card-title text-center fw-bold text-danger-emphasis">Paul Gray</h4>
+                                    <p class="card-text">Bajista de la banda Slipknot</p>
+                                    <p class="text-end">    
+                                        <span class="badge text-bg-danger">Pig Mask</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-lg-4 col-xl-3" data-aos="flip-left">
+                            <div class="card card-libro box-shadow">
+                                <img src="dist/imagenes/Artistas/danny1.jpg" class="card-img-top tam-card" alt="imagen de card">
+                                <div class="card-body d-flex flex-column justify-content-between">
+                                    <h4 class="card-title text-center fw-bold text-danger-emphasis">Danny Worsnop</h4>
+                                    <p class="card-text">Voz de la banda Asking Alexandria</p>
+                                    <p class="text-end">    
+                                        <span class="badge text-bg-danger">Asking Alexandria</span>
+                                    </p>                                
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+            <!--Contenedor titulo videos-->
+            <section class="py-4">
+                <div class="container">
+                    <div class="row align-items-center g-4">
+                        <div class="col-12 col-lg-6" data-aos="fade-left">
+                            <h1 class="display-6 text-black fw-bold">Artistas y Nuestras Marcas</h1>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!--Contenedor videos-->
+            <section class="py-4">
+                <div class="container">
+                    <div class="row align-items-center g-4">
+                        <!--Video 1-->
+                        <div class="col-12 col-sm-6 col-lg-4 h-auto">
+                            <div class="ratio ratio-16x9">
+                                <iframe class="tam-vid" src="https://www.youtube.com/embed/sQiD90jfKYE" title="All_out_life_practice" allowfullscreen></iframe>
+                            </div>                        
+                        </div>
+                        <!--Video 2-->
+                        <div class="col-12 col-sm-6 col-lg-4 h-auto">
+                            <div class="ratio ratio-16x9">
+                                <iframe class="tam-vid" src="https://www.youtube.com/embed/C-bQrTW3z-g?list=RDC-bQrTW3z-g" title="Cirice_tutorial" allowfullscreen></iframe>
+                            </div>                        
+                        </div>
+                        <!--Video 3-->
+                        <div class="col-12 col-sm-6 col-lg-4 h-auto">
+                            <div class="ratio ratio-16x9">
+                                <iframe class="tam-vid" src="https://www.youtube.com/embed/Wg5HFFetpfE" title="Drum_test" allowfullscreen></iframe>
+                            </div>                        
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!--Contenedor referencias-->
+            <section class="py-4">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <!--Referencia 1-->
+                        <div class="col-12 col-sm-6 col-lg-3 h-auto d-flex justify-content-center align-items-center">
+                            <img src="dist/imagenes/Minibotones/boton1.1.png" alt="imagen de card" class="tam-ref borde-ref">
+                        </div>
+                        <!--Referencia 2-->
+                        <div class="col-12 col-sm-6 col-lg-3 h-auto d-flex justify-content-center align-items-center">
+                            <img src="dist/imagenes/Minibotones/boton2.1.png" alt="imagen de card" class="tam-ref borde-ref">
+                        </div>
+                        <!--Referencia 3-->
+                        <div class="col-12 col-sm-6 col-lg-3 h-auto d-flex justify-content-center align-items-center">
+                            <img src="dist/imagenes/Minibotones/boton3.png" alt="imagen de card" class="tam-ref borde-ref">
+                        </div>
+                        <!--Referencia 4-->
+                        <div class="col-12 col-sm-6 col-lg-3 h-auto d-flex justify-content-center align-items-center">
+                            <img src="dist/imagenes/Minibotones/boton4.png" alt="imagen de card" class="tam-ref borde-ref">
+                        </div>
+                    </div>
+                </div>
+            </section>  
+        </main>
+    </body>
+    <script src="dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    </body>
+</html>

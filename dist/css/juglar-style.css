@@ -1,0 +1,109 @@
+/*Principal*/
+:root{
+    --fondo:#B2D7D1;
+    --font-size-titulos: 30px
+}
+/*Titulos*/
+.titulo-estilo{
+  font-size: var(--font-size-titulos);
+}
+/*Body color*/
+.body-color{
+  background-color: var(--fondo);
+}
+/*Fondo cabecera*/
+.head{
+    background-color:#325F58;
+}
+/*Fondo menu*/
+.menu{
+  background-color: #324F5F;
+}
+/*Fondo py*/
+.color-py{
+  background-color: #58A79B;
+}
+/*Barra de busqueda*/
+.form-control {
+  border-radius: 8px; /*Bordes redondeados*/
+  border-color: #5F3239; /*Color del borde*/
+}
+
+/*Fondo verde, letra blanca en palabra buscar*/
+.btn-outline-success { 
+  border-radius: 8px;
+}
+
+/* Efecto al hacer clic en la barra */
+.form-control:focus {
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+  border-color: #000000;
+}
+
+/*Ancho de barra de busqueda*/
+.search-box {
+  width: 80%;
+  max-width: 700px;
+}
+
+/*Boton buscar personalizado*/
+.btn-mi-boton {
+  background-color: #ffffff; /* Fondo*/
+  color: #15803d;            /* Texto*/
+  border-color: #000000;     /* Borde*/
+}
+
+/*Efecto al pasar el ratón*/
+.btn-mi-boton:hover {
+  background-color: #000000; /* Fondo*/
+  color: #ffffff;            /* Texto*/
+}
+/*Color de borde*/
+.brd-color{
+  border-color: #324F5F !important;
+}
+
+.tamaño{
+  width: 100%;
+  height: auto;
+}
+/*Color de texto en carrusel*/
+.color-texto{
+  border-radius: 8px;
+  border-style: outset;
+  background-color: #324F5F;
+  color: white;
+}
+/*Borde contenedor carrusel*/
+.estilo-borde{
+  border-radius: 8px;
+  border-style: solid;
+  border-color: #324F5F;
+}
+/*Tamaño imagenes card*/
+.tam-card{
+  width: 100%;
+  height: 202px;
+  object-fit: cover;
+}
+/*Tamaño videos*/
+.tam-vid{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+/*Tam-ref*/
+.tam-ref{
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+/*Borde contenedor referencias*/
+.borde-ref{
+  border-radius: 8px;
+  border-style: solid;
+  border-color: white;
+}

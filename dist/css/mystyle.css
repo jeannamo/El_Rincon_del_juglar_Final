@@ -1,0 +1,206 @@
+/*DEFINICION DE VARIABLES*/
+:root{
+    --color-azul: rgb(24,24,142);
+    --font-size-titulos: 30px
+}
+
+
+.body{
+    background-color: rgb(2, 70, 129) !important;
+}
+#texto{
+    font-size: medium;
+    color: blueviolet;
+    border: 10px dotted rgb(3, 48, 88);
+    padding: 20px;
+    border-radius: 5%;
+}
+.texto2{
+    font-size: large;
+    color: brown;
+    border: 10px groove rgb(82, 24, 109);
+    padding: 10px;
+    border-radius: 5%;
+}
+/*Pseudo clases*/
+#texto:hover{
+    color: aqua;
+    background-color: black;
+    font-size: 25px;
+    border: 5px dashed rgb(32, 193, 214);
+    padding: 10px;
+    border-radius: 5%;
+}
+
+.button {
+    background-color: blue;
+    color: white;
+    width: 200px;
+    padding: 5px;
+    border-radius: 10%;
+}
+.button:hover {
+    background-color: green;
+    color: white;
+    width: 200px;
+    padding: 5px;
+    border-radius: 10%;
+}
+.button:active {
+    background-color: rgb(3, 48, 88);
+    color: white;
+    width: 200px;
+    padding: 5px;
+    border-radius: 5%;
+}
+.carousel-caption-text{
+    background-color: #000000b3;
+}
+
+/*efecto*/
+.card-libro{
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-libro:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.25) !important;
+}
+.hr-border{
+border-top: 2px solid #fff; 
+}
+
+/*3d*/
+.card-3d{
+    perspective: 1000px;
+    height: 250px;
+}
+
+/*comportamiento y*/
+.card-3d-inner{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s ease;
+    transform-style: preserve-3d;
+}
+
+.card-3d:hover .card-3d-inner{
+    transform: rotateY(180deg)
+}
+
+.card-3d-front, .card-3d-inner{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    justify-content: center;
+}
+
+.card-3d-back{
+    transform: rotateY(180deg);
+
+}
+
+.card-3d-front,
+.card-3d-back{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/*3dx*/
+.card-3dx{
+    perspective: 1000px;
+    height: 250px;
+}
+/*comportamiento x*/
+.card-3d-innerx{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s ease;
+    transform-style: preserve-3d;
+}
+
+.card-3dx:hover .card-3d-innerx{
+    transform: rotateX(180deg)
+}
+
+.card-3d-frontx, .card-3d-innerx{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    justify-content: center;
+}
+
+.card-3d-backx{
+    transform: rotateX(180deg);
+
+}
+
+.card-3d-frontx,
+.card-3d-backx{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/*giro continuo*/
+.card-3d-continuo{
+    perspective: 1000px;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*variable que se va a definir girar3d*/
+.card-3d-inner-continuo{
+    transform-style: preserve-3d;
+    animation: girar3d 8s linear infinite;
+}
+
+.card-3d-front-continuo{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+@keyframes girar3d{
+    from{
+        transform: rotateY(0deg);
+    }
+    to{
+        transform: rotateY(360deg);
+    }
+}
+
+.card-3d-continuo:hover .card-3d-inner-continuo{
+    animation-play-state: paused;
+}
+
+/***************/
